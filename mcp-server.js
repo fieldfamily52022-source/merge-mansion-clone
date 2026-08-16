@@ -306,6 +306,10 @@ jobs:
 
     startServer() {
         const server = http.createServer(async (req, res) => {
+<<<<<<< HEAD
+=======
+            res.setHeader('Content-Type', 'application/json');
+>>>>>>> 50289d88b6826935ff53d940b6903d44f4817a38
             res.setHeader('Access-Control-Allow-Origin', '*');
 
             if (req.method === 'OPTIONS') {
@@ -315,6 +319,7 @@ jobs:
             }
 
             try {
+<<<<<<< HEAD
                 // Serve static files
                 if (req.url === '/' || req.url === '/dashboard.html') {
                     const dashboardPath = path.join(__dirname, 'dashboard.html');
@@ -327,6 +332,8 @@ jobs:
 
                 res.setHeader('Content-Type', 'application/json');
 
+=======
+>>>>>>> 50289d88b6826935ff53d940b6903d44f4817a38
                 // API Routes
                 if (req.url === '/api/issues' && req.method === 'GET') {
                     const status = new URL(`http://localhost${req.url}`).searchParams.get('status') || 'open';
@@ -384,7 +391,10 @@ jobs:
 
         server.listen(this.port, () => {
             console.log(`\n✓ DevOps MCP Server running on http://localhost:${this.port}`);
+<<<<<<< HEAD
             console.log(`  - Dashboard: http://localhost:${this.port}/`);
+=======
+>>>>>>> 50289d88b6826935ff53d940b6903d44f4817a38
             console.log(`  - API: http://localhost:${this.port}/api`);
             console.log(`  - Health: http://localhost:${this.port}/health`);
         });
