@@ -1,0 +1,101 @@
+chainId,tier1,tier2,tier3,tier4,tier5,tier6,category,baseCoins
+1,Acorn,Sprout,Sapling,Young Oak,Mature Oak,Ancient Oak,Nature,10
+2,Pine Cone,Pine Sprout,Pine Shoot,Young Pine,Towering Pine,Majestic Pine,Nature,10
+3,Birch Seed,Birch Sprout,Birch Sapling,Young Birch,White Birch,Silver Birch,Nature,12
+4,Rose Seed,Rose Sprout,Rose Bush,Blooming Rose,Full Rose,Wild Rose Garden,Nature,11
+5,Daisy Seed,Daisy Sprout,Daisy Plant,Daisy Cluster,Daisy Field,Eternal Daisy,Nature,10
+6,Lily Seed,Lily Sprout,Lily Plant,Lily Bloom,Water Lily,Royal Lily,Nature,12
+7,Tulip Seed,Tulip Sprout,Tulip Shoot,Tulip Bud,Blooming Tulip,Vibrant Tulip,Nature,11
+8,Willow Seed,Willow Sprout,Willow Sapling,Young Willow,Weeping Willow,Ancient Willow,Nature,13
+9,Mushroom Spore,Mycelium,Small Mushroom,Mushroom Cap,Glowing Fungus,Eternal Mushroom,Nature,11
+10,Toadstool Spore,Toadstool Shoot,Red Toadstool,Spotted Toadstool,Giant Toadstool,Enchanted Toadstool,Nature,12
+11,Moss Spore,Moss Growth,Moss Carpet,Thick Moss,Luminous Moss,Ancient Moss,Nature,10
+12,Fern Spore,Fern Sprout,Fern Frond,Unfurled Fern,Great Fern,Primeval Fern,Nature,11
+13,Lotus Seed,Lotus Bud,Lotus Shoot,Lotus Flower,Blooming Lotus,Sacred Lotus,Nature,13
+14,Hydrangea Seed,Hydrangea Sprout,Hydrangea Bush,Blooming Hydrangea,Vibrant Hydrangea,Ancient Hydrangea,Nature,12
+15,Sunflower Seed,Sunflower Sprout,Sunflower Stalk,Young Sunflower,Blooming Sunflower,Radiant Sunflower,Nature,11
+16,Maple Seed,Maple Sprout,Maple Sapling,Young Maple,Crimson Maple,Ancient Maple,Nature,12
+17,Waterlily Seed,Waterlily Pad,Waterlily Shoot,Waterlily Float,Waterlily Bloom,Celestial Waterlily,Nature,13
+18,Herb,Crushed Herbs,Herbal Mixture,Raw Potion,Glowing Potion,Elixir of Power,Magic,20
+19,Essence,Concentrated Essence,Potion Base,Minor Potion,Greater Potion,Master Potion,Magic,22
+20,Rune Stone,Inscribed Rune,Glowing Rune,Bound Rune,Activated Rune,Ascended Rune,Magic,24
+21,Quartz Fragment,Raw Quartz,Quartz Crystal,Polished Crystal,Shining Crystal,Resonant Crystal,Magic,23
+22,Crystal Shard,Crystal Fragment,Raw Crystal,Crystal Cluster,Perfect Crystal,Eternal Crystal,Magic,25
+23,Spell Scroll,Apprentice Spell,Initiate Spell,Adept Spell,Master Spell,Ancient Spell,Magic,26
+24,Wand Wood,Carved Wand,Unfinished Wand,Basic Wand,Enchanted Wand,Legendary Wand,Magic,28
+25,Amulet Fragment,Amulet Piece,Raw Amulet,Crafted Amulet,Blessed Amulet,Divine Amulet,Magic,27
+26,Arcane Dust,Refined Dust,Arcane Powder,Enchantment Base,Magical Essence,Pure Magic,Magic,21
+27,Moonstone Fragment,Moonstone Piece,Raw Moonstone,Polished Moonstone,Glowing Moonstone,Celestial Moonstone,Magic,25
+28,Starlight Shard,Starlight Fragment,Starlight Essence,Captured Starlight,Concentrated Starlight,Stellar Magic,Magic,26
+29,Enchantment Ink,Rune Ink,Potion Catalyst,Spell Component,Enchantment Material,Arcane Catalyst,Magic,23
+30,Orb Core,Orb Fragment,Unstable Orb,Stable Orb,Powered Orb,Ascended Orb,Magic,27
+31,Prism Shard,Prism Fragment,Raw Prism,Formed Prism,Enchanted Prism,Prismatic Gem,Magic,24
+32,Twilight Dust,Twilight Essence,Twilight Fragment,Twilight Crystal,Bound Twilight,Twilight Power,Magic,25
+33,Void Shard,Void Fragment,Void Essence,Concentrated Void,Bound Void,Void Heart,Magic,28
+34,Celestial Fragment,Celestial Essence,Celestial Crystal,Celestial Gem,Celestial Power,Cosmic Essence,Magic,29
+35,Quartz,Polished Quartz,Cut Quartz,Shining Quartz,Radiant Quartz,Divine Quartz,Gems,25
+36,Amethyst,Polished Amethyst,Cut Amethyst,Glowing Amethyst,Radiant Amethyst,Sacred Amethyst,Gems,27
+37,Ruby Fragment,Ruby Stone,Raw Ruby,Polished Ruby,Brilliant Ruby,Legendary Ruby,Gems,30
+38,Emerald Fragment,Emerald Stone,Raw Emerald,Polished Emerald,Brilliant Emerald,Sacred Emerald,Gems,31
+39,Sapphire Fragment,Sapphire Stone,Raw Sapphire,Polished Sapphire,Brilliant Sapphire,Celestial Sapphire,Gems,32
+40,Topaz Fragment,Topaz Stone,Raw Topaz,Polished Topaz,Brilliant Topaz,Golden Topaz,Gems,26
+41,Opal Fragment,Opal Stone,Raw Opal,Polished Opal,Iridescent Opal,Prismatic Opal,Gems,28
+42,Diamond Dust,Diamond Chip,Raw Diamond,Polished Diamond,Brilliant Diamond,Perfect Diamond,Gems,35
+43,Pearl,Lustrous Pearl,Brilliant Pearl,Radiant Pearl,Glowing Pearl,Eternal Pearl,Gems,24
+44,Jade Fragment,Jade Stone,Raw Jade,Polished Jade,Sacred Jade,Ancient Jade,Gems,27
+45,Garnet Fragment,Garnet Stone,Raw Garnet,Polished Garnet,Glowing Garnet,Passionate Garnet,Gems,25
+46,Turquoise Fragment,Turquoise Stone,Raw Turquoise,Polished Turquoise,Radiant Turquoise,Sacred Turquoise,Gems,26
+47,Onyx Fragment,Onyx Stone,Raw Onyx,Polished Onyx,Black Onyx,Eternal Onyx,Gems,29
+48,Citrine Fragment,Citrine Stone,Raw Citrine,Polished Citrine,Golden Citrine,Radiant Citrine,Gems,27
+49,Aquamarine Fragment,Aquamarine Stone,Raw Aquamarine,Polished Aquamarine,Brilliant Aquamarine,Ocean Aquamarine,Gems,28
+50,Tourmaline Fragment,Tourmaline Stone,Raw Tourmaline,Polished Tourmaline,Rainbow Tourmaline,Prismatic Tourmaline,Gems,30
+51,Alexandrite Fragment,Alexandrite Stone,Raw Alexandrite,Polished Alexandrite,Color-Shifting Alexandrite,Mystical Alexandrite,Gems,32
+52,Egg,Caterpillar,Chrysalis,Butterfly,Prismatic Butterfly,Celestial Butterfly,Creatures,20
+53,Tadpole,Pollywog,Froglet,Frog,Tree Frog,Ancient Frog,Creatures,19
+54,Worm,Grub,Beetle,Armored Beetle,Golden Beetle,Divine Beetle,Creatures,21
+55,Bee Larva,Bee Pupae,Young Bee,Honey Bee,Glowing Bee,Royal Bee,Creatures,22
+56,Spider Egg,Spiderling,Young Spider,Spinner Spider,Web Weaver,Ancient Spider,Creatures,20
+57,Ant Larva,Ant Pupae,Young Ant,Soldier Ant,Forager Ant,Queen Ant,Creatures,18
+58,Dragonfly Nymph,Dragonfly Larva,Emerging Dragonfly,Young Dragonfly,Iridescent Dragonfly,Ancient Dragonfly,Creatures,23
+59,Lamb,Young Sheep,Woolly Sheep,Fluffy Sheep,Radiant Sheep,Divine Sheep,Creatures,21
+60,Calf,Young Cow,Mature Cow,Majestic Cow,Celestial Cow,Sacred Cow,Creatures,24
+61,Piglet,Young Pig,Plump Pig,Rotund Pig,Truffle Pig,Legendary Pig,Creatures,20
+62,Duckling,Young Duck,Mature Duck,Glowing Duck,Radiant Duck,Sacred Duck,Creatures,19
+63,Chick,Young Chicken,Laying Hen,Golden Hen,Radiant Hen,Divine Hen,Creatures,18
+64,Dragon Egg,Dragon Hatchling,Young Dragon,Adolescent Dragon,Mature Dragon,Ancient Dragon,Creatures,28
+65,Phoenix Egg,Phoenix Chick,Young Phoenix,Adolescent Phoenix,Mature Phoenix,Eternal Phoenix,Creatures,29
+66,Griffin Egg,Griffin Chick,Young Griffin,Adolescent Griffin,Majestic Griffin,Celestial Griffin,Creatures,26
+67,Unicorn Foal,Young Unicorn,Adolescent Unicorn,Majestic Unicorn,Radiant Unicorn,Celestial Unicorn,Creatures,27
+68,Pegasus Foal,Young Pegasus,Adolescent Pegasus,Majestic Pegasus,Radiant Pegasus,Divine Pegasus,Creatures,25
+69,Log,Wooden Board,Wall Frame,Small Cottage,Cottage Home,Manor House,Buildings,15
+70,Stone,Carved Stone,Stone Block,Stone House,Stone Manor,Stone Castle,Buildings,16
+71,Clay Brick,Fired Brick,Brick Stack,Brick House,Brick Manor,Brick Castle,Buildings,17
+72,Wooden Beam,Reinforced Beam,Wooden Structure,Wooden Lodge,Wooden Manor,Wooden Tower,Buildings,18
+73,Marble Dust,Marble Chip,Marble Block,Marble House,Marble Manor,Marble Palace,Buildings,22
+74,Tile,Ceramic Tile,Tiled Floor,Tiled House,Tiled Manor,Tiled Palace,Buildings,16
+75,Foundation Stone,Base Stone,Ground Level,Tower Base,Tower Rising,Tower Complete,Buildings,19
+76,Pillar Base,Stone Pillar,Reinforced Pillar,Grand Pillar,Majestic Pillar,Celestial Pillar,Buildings,20
+77,Roof Tile,Tile Stack,Roof Frame,Small Roof,Complete Roof,Grand Roof,Buildings,17
+78,Temple Foundation,Temple Base,Temple Floor,Small Temple,Grand Temple,Sacred Temple,Buildings,21
+79,Altar Stone,Carved Altar,Finished Altar,Temple Altar,Sacred Altar,Divine Altar,Buildings,20
+80,Bell,Small Bell,Church Bell,Temple Bell,Great Bell,Celestial Bell,Buildings,19
+81,Tower Stone,Tower Block,Tower Section,Tower Base,Tall Tower,Sky Tower,Buildings,23
+82,Castle Stone,Castle Block,Castle Section,Castle Foundation,Small Castle,Grand Castle,Buildings,24
+83,Gate Frame,Wooden Gate,Reinforced Gate,Iron Gate,Grand Gate,Legendary Gate,Buildings,22
+84,Bridge Plank,Bridge Beam,Bridge Section,Small Bridge,Grand Bridge,Eternal Bridge,Buildings,23
+85,Monument Stone,Monument Block,Monument Foundation,Monument Base,Rising Monument,Completed Monument,Buildings,25
+86,Apple Seed,Apple Blossom,Young Apple,Ripe Apple,Golden Apple,Legendary Apple,Food,12
+87,Berry,Wild Berry,Harvested Berry,Prepared Berry,Berry Preserve,Berry Elixir,Food,11
+88,Grain,Harvested Grain,Dried Grain,Ground Flour,Dough,Loaf of Bread,Food,10
+89,Milk,Fresh Milk,Churned Butter,Whipped Butter,Golden Butter,Legendary Butter,Food,13
+90,Egg,Fresh Egg,Cracked Egg,Cooked Egg,Prepared Egg,Legendary Egg,Food,11
+91,Honey Comb,Raw Honey,Strained Honey,Bottled Honey,Golden Honey,Divine Honey,Food,14
+92,Grape,Harvested Grape,Prepared Grape,Grape Juice,Aged Wine,Fine Wine,Food,15
+93,Tomato,Ripe Tomato,Prepared Tomato,Tomato Sauce,Bottled Sauce,Legendary Sauce,Food,12
+94,Cheese Base,Fresh Cheese,Aged Cheese,Fine Cheese,Premium Cheese,Legendary Cheese,Food,16
+95,Cinnamon Bark,Dried Cinnamon,Ground Cinnamon,Cinnamon Spice,Pure Cinnamon,Divine Cinnamon,Food,13
+96,Sugar Cane,Harvested Cane,Pressed Juice,Raw Sugar,Refined Sugar,Pure Sugar,Food,11
+97,Cocoa Pod,Cocoa Beans,Dried Beans,Roasted Beans,Cocoa Powder,Pure Cocoa,Food,14
+98,Cake Batter,Cake Dough,Baked Cake,Frosted Cake,Decorated Cake,Legendary Cake,Food,17
+99,Pie Dough,Pie Crust,Prepared Pie,Baked Pie,Decorated Pie,Legendary Pie,Food,16
+100,Tea Leaves,Dried Leaves,Brewed Tea,Steeped Tea,Fine Tea,Legendary Tea,Food,15
