@@ -1,0 +1,208 @@
+================================================================================
+MERGE MANSION DEVOPS - READY TO RUN
+================================================================================
+
+Everything is set up! Just follow these steps:
+
+================================================================================
+STEP 1: GET GITHUB TOKEN (5 MINUTES)
+================================================================================
+
+1. Open: https://github.com/settings/tokens
+2. Click: "Generate new token (classic)"
+3. Set Name: "DevOps MCP Server"
+4. Check these boxes:
+   ☑ repo (full control)
+   ☑ workflow (workflows)
+   ☑ project (projects)
+5. Click: "Generate token"
+6. COPY THE TOKEN (save it somewhere safe!)
+
+You'll need this token in the next step.
+
+================================================================================
+STEP 2: RUN AUTOMATED SETUP (10 MINUTES)
+================================================================================
+
+Open Terminal/PowerShell and run these commands:
+
+Windows (PowerShell):
+--------------------
+cd C:\Users\Owner\merge-mansion-devops
+npm install
+node setup.js
+
+Mac/Linux (Terminal):
+---------------------
+cd ~/merge-mansion-devops
+npm install
+node setup.js
+
+The setup script will ask for:
+1. GitHub token (paste the one you copied)
+2. GitHub username (e.g., "myusername")
+3. Repository name (default: merge-mansion-clone)
+
+Just answer the prompts and wait for "✅ Setup Complete!"
+
+================================================================================
+STEP 3: START THE SERVER (2 MINUTES)
+================================================================================
+
+After setup completes, run:
+
+npm start
+
+You should see:
+✓ DevOps MCP Server running on http://localhost:3000
+✓ API: http://localhost:3000/api
+✓ Health: http://localhost:3000/health
+
+Leave this terminal running!
+
+================================================================================
+STEP 4: OPEN DASHBOARD (1 MINUTE)
+================================================================================
+
+Open a SECOND terminal/PowerShell window (keep the first one running!)
+
+Windows:
+--------
+start dashboard.html
+
+Mac:
+----
+open dashboard.html
+
+Linux:
+------
+xdg-open dashboard.html
+
+Or just open "dashboard.html" file in your browser manually.
+
+================================================================================
+STEP 5: YOU'RE DONE! 🎉
+================================================================================
+
+Your dashboard should be open showing:
+- Issue Creation Form
+- Pipelines Tab
+- Metrics Display
+- GitHub Sync
+
+Try creating a test issue:
+1. Click "Create Issue" tab
+2. Title: "Test Issue"
+3. Type: Feature
+4. Priority: Medium
+5. Click "Create Issue"
+
+Then check your GitHub: https://github.com/YOUR_USERNAME/merge-mansion-clone
+You should see the issue there!
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Issue: "npm: command not found"
+Fix: Install Node.js from https://nodejs.org
+
+Issue: "GitHub token error"
+Fix: Verify token copied correctly, has right scopes, and set in .env
+
+Issue: "Dashboard is blank"
+Fix: Refresh browser, check http://localhost:3000/health
+
+Issue: "npm install fails"
+Fix: Run: npm cache clean --force, then npm install again
+
+More help? See: DEVOPS_SETUP.md or README.md
+
+================================================================================
+FILES AVAILABLE
+================================================================================
+
+Documentation:
+- GET_STARTED.md        ← You're here!
+- README.md             ← Full overview
+- QUICK_START.md        ← Fast reference
+- INSTALL.md            ← Setup guide
+- DEVOPS_SETUP.md       ← Detailed setup & API docs
+- GITHUB_SETUP.md       ← GitHub configuration
+- ARCHITECTURE.md       ← System design
+
+Code:
+- mcp-server.js         ← DevOps server
+- dashboard.html        ← Web dashboard
+- setup.js              ← Automated setup
+- github-setup-automation.js ← GitHub automation
+
+================================================================================
+WHAT YOU GET
+================================================================================
+
+After setup:
+✓ Automated issue creation
+✓ Live dashboard tracking
+✓ GitHub integration
+✓ CI/CD pipelines (build, test, deploy)
+✓ Real-time metrics
+✓ Complete documentation
+✓ Production-ready system
+
+================================================================================
+YOUR WORKFLOW
+================================================================================
+
+1. Make a request
+   "Add new game feature"
+
+2. DevOps creates issue
+   GitHub Issue #1 created
+
+3. Dashboard shows it
+   "In Progress" badge
+
+4. Pipelines run
+   Build ✓ Test ✓ Deploy ✓
+
+5. Dashboard updates
+   "Deployed!" ✓
+
+6. Done!
+
+================================================================================
+READY TO GO?
+================================================================================
+
+Follow the steps above and you'll be up and running in 20 minutes!
+
+Questions? Read:
+- GET_STARTED.md (this was too verbose, that's better)
+- QUICK_START.md
+- README.md
+
+Good luck! 🚀
+
+================================================================================
+COPY & PASTE COMMANDS BELOW
+================================================================================
+
+STEP 1 - Setup:
+cd merge-mansion-devops
+npm install
+node setup.js
+
+STEP 2 - Start Server:
+npm start
+
+STEP 3 - Open Dashboard:
+Windows: start dashboard.html
+Mac: open dashboard.html
+Linux: xdg-open dashboard.html
+
+Then check GitHub: https://github.com/YOUR_USERNAME/merge-mansion-clone
+
+DONE! 🎉
+
+================================================================================
